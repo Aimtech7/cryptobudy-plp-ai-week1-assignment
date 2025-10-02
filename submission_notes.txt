@@ -1,0 +1,10 @@
+Submission Notes:
+ README included
+- chatbot .py file included
+- screenshots folder 
+summary provided below
+
+ summary:
+CryptoBuddy uses simple rule-based decision-making:
+ it maps user keywords to intents, reads a structured dataset, scores candidates with weighted rules (trend + market cap + sustainability),
+  and returns the top-scoring coin. This mirrors basic AI pipelines: input → intent detection → evaluation → decision.
